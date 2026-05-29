@@ -1,0 +1,14 @@
+streamlit
+pandas
+numpy
+geopandas
+pyogrio
+shapely
+fiona
+matplotlib
+seaborn
+plotly
+openpyxl
+folium
+streamlit-folium
+mapclassify
