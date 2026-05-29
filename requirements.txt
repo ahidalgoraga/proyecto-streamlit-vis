@@ -4,7 +4,6 @@ numpy
 geopandas
 pyogrio
 shapely
-fiona
 matplotlib
 seaborn
 plotly
